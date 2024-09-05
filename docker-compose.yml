@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  netreplica:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nrx
+    image: netreplica:1.3
+    volumes:
+      - ./conf:/nrx/conf
+    network_mode: "host"
