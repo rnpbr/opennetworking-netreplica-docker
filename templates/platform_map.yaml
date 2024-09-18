@@ -39,7 +39,7 @@ kinds:
   clab:
     junos:
       nodes:
-        template: clab/nodes/junos_vmx.j2
+        template: clab/nodes/vjunosevolved.j2
 
     ceos:
       nodes:
