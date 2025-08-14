@@ -6,7 +6,7 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: nrx
-    image: netreplica:1.3
+    image: netreplica:0.8.0
     volumes:
       - ./conf:/nrx/conf
     network_mode: "host"
