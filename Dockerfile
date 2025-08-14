@@ -1,9 +1,9 @@
-FROM python:3.9.13-alpine
+FROM python:3.13-alpine
 
-LABEL version="0.6.1"
+LABEL version="0.8.0"
 
 RUN curl -sL https://bootstrap.pypa.io/get-pip.py | python3.9 -
-RUN pip install nrx==0.6.1
+RUN pip install nrx==0.8.0
 
 
 WORKDIR /nrx

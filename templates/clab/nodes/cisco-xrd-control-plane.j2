@@ -1,0 +1,5 @@
+        {{ name }}:
+            kind: cisco_xrd
+            image: xrd-control-plane:7.10.2
+            {% include 'clab/node_params.j2' %}
+            {% include 'clab/labels.j2' %}
